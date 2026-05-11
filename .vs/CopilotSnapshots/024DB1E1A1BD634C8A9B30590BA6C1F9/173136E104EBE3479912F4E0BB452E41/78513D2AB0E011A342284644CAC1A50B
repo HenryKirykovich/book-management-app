@@ -1,0 +1,37 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace BookManagment_Aplication
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void btnRead_Click(object sender, EventArgs e)
+        {
+            // TODO: читать книги из MongoDB и отображать
+        }
+
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+            // TODO: загрузить выбранную книгу в поля для редактирования
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            // TODO: удалить книгу из MongoDB
+        }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            // TODO: сохранить / обновить книгу в MongoDB
+            // Title:  txtTitle.Text
+            // Author: txtAuthor.Text
+            // Genre:  txtGenre.Text
+            // Year:   txtYear.Text
+        }
+    }
+}

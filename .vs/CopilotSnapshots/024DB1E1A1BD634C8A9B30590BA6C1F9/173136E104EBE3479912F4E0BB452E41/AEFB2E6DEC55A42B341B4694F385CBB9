@@ -1,0 +1,51 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace BookManagment_Aplication
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void btnRead_Click(object sender, EventArgs e)
+        {
+            // TODO: загрузить книги из MongoDB и отобразить
+            MessageBox.Show("Read – здесь будем загружать книги из MongoDB.");
+        }
+
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+            // TODO: разрешить редактирование полей
+            txtTitle.ReadOnly  = false;
+            txtAuthor.ReadOnly = false;
+            txtGenre.ReadOnly  = false;
+            txtYear.ReadOnly   = false;
+            txtTitle.Focus();
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            // TODO: удалить выбранную книгу из MongoDB
+            if (string.IsNullOrWhiteSpace(txtTitle.Text))
+            {
+                MessageBox.Show("Введите Title книги, которую хотите удалить.");
+                return;
+            }
+            MessageBox.Show($"Delete – удалим книгу: {txtTitle.Text}");
+        }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtTitle.Text))
+            {
+                MessageBox.Show("Поле Title обязательно.");
+                return;
+            }
+            // TODO: сохранить / обновить книгу в MongoDB
+            MessageBox.Show($"Save:\nTitle: {txtTitle.Text}\nAuthor: {txtAuthor.Text}\nGenre: {txtGenre.Text}\nYear: {txtYear.Text}");
+        }
+    }
+}

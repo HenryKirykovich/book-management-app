@@ -1,0 +1,45 @@
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\BookManagment Aplication.exe.config
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\BookManagment Aplication.exe
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\BookManagment Aplication.pdb
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\DnsClient.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\MongoDB.Bson.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\MongoDB.Driver.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\SharpCompress.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Snappier.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Buffers.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Memory.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Security.AccessControl.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Text.Encoding.CodePages.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\ZstdSharp.dll
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\DnsClient.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\MongoDB.Bson.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\MongoDB.Driver.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\Snappier.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Buffers.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Memory.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Security.AccessControl.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Text.Encoding.CodePages.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment Aplication.csproj.AssemblyReference.cache
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment_Aplication.Form1.resources
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment_Aplication.Properties.Resources.resources
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment Aplication.csproj.GenerateResource.cache
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment Aplication.csproj.CoreCompileInputs.cache
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookMana.C158B38F.Up2Date
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment Aplication.exe
+C:\Users\henry\Desktop\DEV420\Week_4\BookManagment Aplication\BookManagment Aplication\obj\Debug\BookManagment Aplication.pdb

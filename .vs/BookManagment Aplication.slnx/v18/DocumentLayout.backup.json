@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|c:\\users\\henry\\desktop\\dev420\\week_4\\bookmanagment aplication\\bookmanagment aplication\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|solutionrelative:bookmanagment aplication\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|c:\\users\\henry\\desktop\\dev420\\week_4\\bookmanagment aplication\\bookmanagment aplication\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|solutionrelative:bookmanagment aplication\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|c:\\users\\henry\\desktop\\dev420\\week_4\\bookmanagment aplication\\bookmanagment aplication\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|solutionrelative:bookmanagment aplication\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D17C4AF-5435-4BEF-A0B1-A13731942420}|NewFolder1{9D17C4AF-5435-4BEF-A0B1-A13731942420}|C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{9D17C4AF-5435-4BEF-A0B1-A13731942420}|NewFolder1{9D17C4AF-5435-4BEF-A0B1-A13731942420}|solutionrelative:.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|c:\\users\\henry\\desktop\\dev420\\week_4\\bookmanagment aplication\\bookmanagment aplication\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|solutionrelative:bookmanagment aplication\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|c:\\users\\henry\\desktop\\dev420\\week_4\\bookmanagment aplication\\bookmanagment aplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|solutionrelative:bookmanagment aplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|c:\\users\\henry\\desktop\\dev420\\week_4\\bookmanagment aplication\\bookmanagment aplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F0C468F6-7313-48A2-8B42-8AC53C5A47EF}|BookManagment Aplication\\BookManagment Aplication.csproj|solutionrelative:bookmanagment aplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\BookService.cs",
+              "RelativeDocumentMoniker": "BookManagment Aplication\\BookService.cs",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\BookService.cs",
+              "RelativeToolTip": "BookManagment Aplication\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T16:58:48.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Book.cs",
+              "RelativeDocumentMoniker": "BookManagment Aplication\\Book.cs",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Book.cs",
+              "RelativeToolTip": "BookManagment Aplication\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T16:58:15.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\.editorconfig",
+              "RelativeDocumentMoniker": ".editorconfig",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\.editorconfig",
+              "RelativeToolTip": ".editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-10T16:56:27.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "BookManagment Aplication\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Form1.Designer.cs",
+              "RelativeToolTip": "BookManagment Aplication\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:26:44.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\App.config",
+              "RelativeDocumentMoniker": "BookManagment Aplication\\App.config",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\App.config",
+              "RelativeToolTip": "BookManagment Aplication\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-05T01:38:47.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Form1.cs",
+              "RelativeDocumentMoniker": "BookManagment Aplication\\Form1.cs",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Form1.cs",
+              "RelativeToolTip": "BookManagment Aplication\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T00:48:23.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Form1.cs",
+              "RelativeDocumentMoniker": "BookManagment Aplication\\Form1.cs",
+              "ToolTip": "C:\\Users\\henry\\Desktop\\DEV420\\Week_4\\BookManagment Aplication\\BookManagment Aplication\\Form1.cs [Design]",
+              "RelativeToolTip": "BookManagment Aplication\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T00:42:36.908Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
