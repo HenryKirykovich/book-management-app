@@ -4,10 +4,12 @@ using System.Windows.Forms;
 
 namespace BookManagment_Aplication
 {
+    // Main Windows Forms view — handles all UI interactions for the book management app
     public partial class Form1 : Form
     {
         private readonly BookService _service = new BookService();
         private List<Book> _books = new List<Book>();
+        // Tracks which book is currently selected in the list (-1 means no selection)
         private int _currentIndex = -1;
 
         public Form1()
